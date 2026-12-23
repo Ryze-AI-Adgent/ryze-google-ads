@@ -1,0 +1,34 @@
+{
+  "name": "ryze-google-ads",
+  "displayName": "Google Ads by Ryze AI",
+  "version": "1.0.0",
+  "description": "Audits Google Ads accounts, finds wasted searches, tracks the monthly budget, reviews Performance Max and checks bidding. Works from live data through Ryze AI or from files you export. Can add negative keywords, pause or enable campaigns and keywords, change budgets and bids, and apply Google recommendations, each only after you approve it.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-google-ads",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-google-ads",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
+  "supportUrl": "https://help.get-ryze.ai/",
+  "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-google-ads#readme",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "google-ads",
+    "ppc",
+    "search-terms",
+    "performance-max",
+    "smart-bidding",
+    "budget-pacing",
+    "ads-audit"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
+}
