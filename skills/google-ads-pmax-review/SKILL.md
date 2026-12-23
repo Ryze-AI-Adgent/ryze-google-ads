@@ -1,6 +1,6 @@
 ---
 name: google-ads-pmax-review
-description: 'Reviews running Google Ads Performance Max campaigns: tracking, profit against break-even, missing or weak assets in each asset group, and what to check about brand searches, channels and landing pages. Use when asked "is my Performance Max working", "review my PMax campaign", "why is my ad strength poor" or "which asset groups should I fix". For normal Search campaigns, use google-ads-search-terms. For the whole account, use google-ads-audit.'
+description: 'Performance Max (PMax) review with Ryze AI: check conversion tracking, profit against break-even ROAS and missing or weak assets in each asset group of your Google Ads campaigns. Use when asked "is my Performance Max working", "review my PMax campaign", "why is my ad strength poor" or "which asset groups should I fix". For normal Search campaigns, use google-ads-search-terms. For the whole account, use google-ads-audit.'
 ---
 
 # Performance Max review

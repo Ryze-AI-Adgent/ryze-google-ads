@@ -1,6 +1,6 @@
 ---
 name: google-ads-budget-pacing
-description: 'Compares Google Ads spend this month with the monthly budget and works out the daily spend needed for the rest of the month. Shows which campaigns are held back by their budget and can change daily budgets after approval. Use when asked "am I on track with my Google Ads budget", "will I overspend this month", "how much should I spend per day" or "set my daily budgets to hit the monthly target". For profit and tracking problems, use google-ads-audit.'
+description: 'Google Ads budget pacing with Ryze AI: compare month-to-date ad spend with your monthly budget, spot overspend or underspend, and get the daily budget you need for the rest of the month. Shows which campaigns are held back by their budget and can change daily budgets after approval. Use when asked "am I on track with my Google Ads budget", "will I overspend this month", "how much should I spend per day" or "set my daily budgets to hit the monthly target". For profit and tracking problems, use google-ads-audit.'
 ---
 
 # Google Ads budget pacing
