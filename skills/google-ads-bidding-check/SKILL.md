@@ -1,6 +1,6 @@
 ---
 name: google-ads-bidding-check
-description: 'Google Ads Smart Bidding check with Ryze AI: see whether target CPA, target ROAS or manual bidding fits each campaign''s conversions, goal and margin. Suggests small tests with exact numbers. Use when asked "is my Smart Bidding set up right", "should I switch to target CPA", "what target ROAS should I set" or "are my keyword bids too high". For the whole account, use google-ads-audit.'
+description: 'Google Ads Smart Bidding check: see whether target CPA, target ROAS or manual bidding fits each campaign''s conversions, goal and margin. Suggests small tests with exact numbers. Use when asked "is my Smart Bidding set up right", "should I switch to target CPA", "what target ROAS should I set" or "are my keyword bids too high". For the whole account, use google-ads-audit.'
 ---
 
 # Google Ads bidding check

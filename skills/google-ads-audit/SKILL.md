@@ -1,6 +1,6 @@
 ---
 name: google-ads-audit
-description: 'Google Ads audit with Ryze AI: check conversion tracking, wasted spend, profit, bidding, ads and Google recommendations across the account, and rank PPC problems by the money they touch. Use when asked "audit my Google Ads", "where am I wasting money in Google Ads", "why did my cost per conversion go up" or "should I apply these Google recommendations". For one topic in depth, use google-ads-search-terms, google-ads-budget-pacing, google-ads-pmax-review or google-ads-bidding-check.'
+description: 'Google Ads audit: check conversion tracking, wasted spend, profit, bidding, ads and Google recommendations across the account, and rank PPC problems by the money they touch. Use when asked "audit my Google Ads", "where am I wasting money in Google Ads", "why did my cost per conversion go up" or "should I apply these Google recommendations". For one topic in depth, use google-ads-search-terms, google-ads-budget-pacing, google-ads-pmax-review or google-ads-bidding-check.'
 ---
 
 # Google Ads audit

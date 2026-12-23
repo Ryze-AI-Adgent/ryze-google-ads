@@ -1,8 +1,8 @@
 {
   "name": "ryze-google-ads",
   "displayName": "Google Ads by Ryze AI",
-  "version": "1.0.3",
-  "description": "Google Ads plugin for Claude by Ryze AI. Run a Google Ads audit, find wasted spend, clean up search terms and negative keywords, track budget pacing, review Performance Max (PMax) and check Smart Bidding with target CPA or target ROAS. The Ryze AI Google Ads MCP reads your live campaigns, keywords, conversions and PPC results, or you can upload reports. Ryze AI can add negative keywords, change budgets and bids and pause campaigns, only after you approve each change.",
+  "version": "1.0.4",
+  "description": "Google Ads reporting and account review from your own data. Reads campaigns, keywords, search terms, budgets, conversions and Performance Max (PMax) asset groups, and shows wasted spend, budget pacing, negative keyword candidates and bidding settings such as target CPA and target ROAS. Works with live Google Ads data through the Ryze AI MCP connector or with reports you upload. Adding negative keywords or changing budgets, bids and campaign status needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"

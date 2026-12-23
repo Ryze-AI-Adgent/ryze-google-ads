@@ -1,6 +1,6 @@
 ---
 name: google-ads-search-terms
-description: 'Google Ads search terms cleanup with Ryze AI: find wasted ad spend, build a negative keywords list, spot negatives that block good searches, and get keyword ideas from converting queries. Can add the approved negative keywords. Use when asked "which search terms waste money", "find negative keywords", "clean up my search terms" or "what new keywords should I add". For Performance Max, use google-ads-pmax-review.'
+description: 'Google Ads search terms cleanup: find wasted ad spend, build a negative keywords list, spot negatives that block good searches, and get keyword ideas from converting queries. Can add the approved negative keywords. Use when asked "which search terms waste money", "find negative keywords", "clean up my search terms" or "what new keywords should I add". For Performance Max, use google-ads-pmax-review.'
 ---
 
 # Google Ads search terms
